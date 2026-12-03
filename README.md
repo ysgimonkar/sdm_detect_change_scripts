@@ -1,4 +1,4 @@
-# How well can statistical models detect ecological change in simulated Southern Ocean assemblages? 
+# Can species distribution models recover ecological change from patchy, opportunistic data? A simulation study informed by Southern Ocean plankton observations.
 
 The code and data provided here will allow anyone to reproduce the analyses and results described in the manuscript.
 
